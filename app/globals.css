@@ -3,12 +3,12 @@
 @tailwind utilities;
 
 :root {
-  --background: #FAF9F7;
-  --foreground: #1E1E1E;
-  --card: #FFFFFF;
-  --border: #E7E5E4;
-  --muted: #666666;
-  --accent: #5B7B5A;
+  --background: #FFE3F1;
+  --foreground: #2A1458;
+  --card: #FFF5FA;
+  --border: #F5B5D6;
+  --muted: #5E4A7A;
+  --accent: #B30F6B;
 }
 
 body {

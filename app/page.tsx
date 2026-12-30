@@ -29,11 +29,6 @@ export const metadata: Metadata = {
   },
 };
 
-// Front page banner. Leave empty to show the text title instead.
-// To use a banner photo, upload it to R2 and paste its full URL here,
-// e.g. "https://images.purslanequeen.com/site/banner.jpg"
-const HERO_IMAGE = "";
-
 export default async function HomePage() {
   const galleries = await loadGalleries();
   const posts = await loadBlogPosts();
@@ -65,51 +60,21 @@ export default async function HomePage() {
 
       <Navigation />
 
-      {/* Hero Section */}
-      <header className="relative flex min-h-[70vh] items-center justify-center overflow-hidden">
-        {/* Subtle background gradient for warmth */}
-        <div className="absolute inset-0 bg-gradient-to-b from-card/30 to-background" />
-
-        <div className="relative z-10 text-center px-4 py-20 sm:px-6 lg:px-8">
-          {HERO_IMAGE ? (
-            <Image
-              src={HERO_IMAGE}
-              alt="Purslane Queen"
-              width={800}
-              height={250}
-              priority
-              className="mx-auto"
-            />
-          ) : (
-            <>
-              <h1 className="font-cormorant text-5xl font-light tracking-wide text-foreground md:text-7xl">
-                Purslane Queen
-              </h1>
-              <p className="mt-4 font-montserrat text-sm uppercase tracking-[0.2em] text-muted">
-                A flower garden journal
-              </p>
-            </>
-          )}
-          {/* Divider line */}
-          <div className="mx-auto mt-8 h-px w-16 bg-border" />
-
-          {/* Scroll indicator */}
-          <div className="mt-12 animate-bounce">
-            <svg
-              className="w-5 h-5 mx-auto text-muted"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-              strokeWidth={1.5}
-            >
-              <path
-                strokeLinecap="round"
-                strokeLinejoin="round"
-                d="M19.5 8.25l-7.5 7.5-7.5-7.5"
-              />
-            </svg>
-          </div>
-        </div>
+      {/* Hero banner */}
+      <header className="mx-auto max-w-[1200px] px-4 pt-4 text-center sm:px-6 lg:px-8">
+        <h1 className="sr-only">Purslane Queen</h1>
+        <Image
+          src="/images/purslanequeenbanner.jpg"
+          alt="Orange flowers and a crowned bee on a pink background"
+          width={1200}
+          height={450}
+          priority
+          unoptimized
+          className="h-auto w-full rounded-lg"
+        />
+        <p className="mt-6 font-montserrat text-sm uppercase tracking-[0.2em] text-muted">
+          A flower garden journal
+        </p>
       </header>
 
       <main className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8">

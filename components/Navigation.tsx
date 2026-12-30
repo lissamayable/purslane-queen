@@ -24,8 +24,8 @@ export default function Navigation() {
   return (
     <nav aria-label="Main navigation" className="w-full bg-background">
       <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-3 px-4 py-4 sm:gap-6 sm:px-6 lg:px-8">
-        {/* Logo (links home) and banner */}
-        <div className="flex min-w-0 flex-1 items-center gap-3 sm:gap-4">
+        {/* Logo (links home) */}
+        <div className="flex items-center">
           <Link href="/" className="shrink-0">
             <Image
               src="/images/purslanequeenlogo.png"
@@ -37,15 +37,6 @@ export default function Navigation() {
               className="h-auto w-24 sm:w-32 lg:w-40"
             />
           </Link>
-          <Image
-            src="/images/purslanequeenbanner.jpg"
-            alt=""
-            width={1200}
-            height={450}
-            priority
-            unoptimized
-            className="h-auto w-full min-w-0 max-w-[480px] rounded"
-          />
         </div>
 
         {/* Desktop Links */}
