@@ -1,5 +1,3 @@
-Welcome to Purslane Queen: Growing, Learning, and Sharing the Joy of Gardening
-
 Welcome to Purslane Queen! Gardening is a wonderful way to get creative, connect with nature, and watch something grow from the smallest seed or cutting. But gardening can also come with plenty of questions. When should you collect seeds? How do you know they're ready? What's the best way to start a new plant? And what do you do when things don't go quite as planned?
 
 That's what Purslane Queen is here for! My goal is to share helpful gardening tips, tricks, and practical advice that make growing plants a little less intimidating and a lot more enjoyable. Whether you're just getting started or have been gardening for years, you'll find ideas for propagating plants, saving seeds, growing new flowers, and learning along the way. I'll be sharing what I've learned, exploring different techniques, and breaking things down into simple steps that you can try in your own garden.
