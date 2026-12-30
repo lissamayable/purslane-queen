@@ -5,10 +5,6 @@ import Link from "next/link";
 import { usePathname } from "next/navigation";
 import Image from "next/image";
 
-// Optional logo. Put a file in /public/images (e.g. "/images/logo.png") and set it here.
-// Leave empty to show just the name.
-const LOGO_IMAGE = "";
-
 const navItems = [
   { label: "Home", href: "/" },
   { label: "Gallery", href: "/gallery" },
@@ -27,25 +23,33 @@ export default function Navigation() {
 
   return (
     <nav aria-label="Main navigation" className="w-full bg-background">
-      <div className="mx-auto flex max-w-[1200px] items-center justify-between px-4 py-6 sm:px-6 lg:px-8">
-        {/* Logo */}
-        <Link href="/" className="flex items-center gap-3">
-          {LOGO_IMAGE && (
+      <div className="mx-auto flex max-w-[1200px] items-center justify-between gap-3 px-4 py-4 sm:gap-6 sm:px-6 lg:px-8">
+        {/* Logo (links home) and banner */}
+        <div className="flex min-w-0 flex-1 items-center gap-3 sm:gap-4">
+          <Link href="/" className="shrink-0">
             <Image
-              src={LOGO_IMAGE}
-              alt="Purslane Queen"
-              width={40}
-              height={60}
+              src="/images/purslanequeenlogo.png"
+              alt="Purslane Queen home"
+              width={450}
+              height={299}
               priority
+              unoptimized
+              className="h-auto w-24 sm:w-32 lg:w-40"
             />
-          )}
-          <span className="font-cormorant text-2xl font-normal tracking-wide text-foreground">
-            Purslane Queen
-          </span>
-        </Link>
+          </Link>
+          <Image
+            src="/images/purslanequeenbanner.jpg"
+            alt=""
+            width={1200}
+            height={450}
+            priority
+            unoptimized
+            className="h-auto w-full min-w-0 max-w-[480px] rounded"
+          />
+        </div>
 
         {/* Desktop Links */}
-        <div className="hidden items-center gap-8 md:flex">
+        <div className="hidden shrink-0 items-center gap-5 md:flex lg:gap-8">
           {navItems.map((item) => (
             <Link
               key={item.href}
@@ -67,7 +71,7 @@ export default function Navigation() {
           aria-label={mobileOpen ? "Close menu" : "Open menu"}
           aria-expanded={mobileOpen}
           onClick={() => setMobileOpen((prev) => !prev)}
-          className="flex h-10 w-10 flex-col items-center justify-center gap-[5px] md:hidden"
+          className="flex h-10 w-10 shrink-0 flex-col items-center justify-center gap-[5px] md:hidden"
         >
           <span
             className={`block h-[2px] w-6 bg-foreground transition-all duration-200 ${
