@@ -1,7 +1,6 @@
 import { Metadata } from "next";
 import { loadGalleries } from "@/lib/content";
 import GalleryCard from "@/components/GalleryCard";
-import SectionHeading from "@/components/SectionHeading";
 import Navigation from "@/components/Navigation";
 import Footer from "@/components/Footer";
 
@@ -37,9 +36,21 @@ export default async function GalleryPage() {
     <div className="min-h-screen bg-background">
       <Navigation />
 
-      <main className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8 py-16 md:py-24">
-        <SectionHeading title="Gallery" subtitle="Photos from the garden" />
+      {/* Gallery banner */}
+      <header className="mx-auto max-w-[1200px] px-4 pt-4 text-center sm:px-6 lg:px-8">
+        <h1 className="sr-only">Gallery</h1>
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          src="/images/purslanequeengallery.png"
+          alt="Purslane Queen gallery banner"
+          className="h-auto w-full rounded-lg"
+        />
+        <p className="mt-6 font-montserrat text-sm uppercase tracking-[0.2em] text-muted">
+          Photos from the garden
+        </p>
+      </header>
 
+      <main className="mx-auto max-w-[1200px] px-4 sm:px-6 lg:px-8 py-16 md:py-24">
         {galleries.length > 0 ? (
           <div className="mt-8 grid gap-x-8 gap-y-12 grid-cols-1 md:grid-cols-2 lg:grid-cols-3">
             {galleries.map((gallery) => (
